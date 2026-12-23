@@ -127,6 +127,8 @@ footer{text-align:center;color:#8fa79a;font-size:.84rem;padding:28px 16px 40px}
 @keyframes in{from{opacity:0;transform:translateY(10px)}}
 @media(max-width:959px){.top,.bottom,.side{display:none}.mid{grid-template-columns:minmax(0,1fr)}.mobile{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}}
 @media(max-width:580px){form{flex-direction:column}form .btn{height:54px}.mobile{grid-template-columns:repeat(2,minmax(0,1fr))}.search{padding:16px}.frame-in{padding:10px}.tabs{display:grid;grid-template-columns:1fr 1fr;width:100%}.date{width:100%;text-align:center}}
+/* ترتيب الموبايل: الرئيس منفرداً في المنتصف ثم النائب وأمين الصندوق */
+@media(max-width:959px){.mobile{grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:520px;margin-inline:auto}.mobile .card.lead{grid-column:1/-1;justify-self:center;width:calc(50% - 6px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 #page{max-width:720px;padding-top:22px;min-height:70vh}
 #page[hidden],main[hidden]{display:none}
