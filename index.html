@@ -146,6 +146,8 @@ footer{text-align:center;color:#8fa79a;font-size:.84rem;padding:28px 16px 40px}
 .team h3{font-family:var(--head);color:var(--gold2);text-align:center;margin-bottom:14px}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 @media(max-width:580px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* الموبايل (نتائج البحث والاستعلام): الرئيس منفرداً ثم النائب بجانبه أمين الصندوق */
+@media(max-width:959px){.team .grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:520px;margin-inline:auto}.team .card.lead{grid-column:1/-1;justify-self:center;width:calc(50% - 6px)}}
 @media print{.team,#back,.under{display:none!important}.solo{border:0;padding:0}body{background:#fff}header,.title,.herosec,.search,.banner,.ballot,footer,.acts,.lb,.toast{display:none!important}.mtop,.comm{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
 </head>
